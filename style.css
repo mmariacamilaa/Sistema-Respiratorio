@@ -1,0 +1,148 @@
+/* Estilos generales */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #ffffff;   /* Fondo blanco */
+  color: #333333;              /* Texto gris oscuro */
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Encabezado */
+header {
+  padding: 20px;
+  background: #f0f4f8;         /* Fondo gris muy claro */
+}
+
+h1 {
+  font-size: 2em;
+  color: #2a6ebb;              /* Azul suave */
+}
+
+p {
+  color: #555555;              /* Texto gris medio */
+}
+
+/* Imagen principal */
+.hero img {
+  width: 25%;
+  margin: 20px auto;
+  display: block;
+}
+
+/* Sección de enfermedades */
+.enfermedades {
+  margin: 30px 0;
+}
+
+.enfermedades h2 {
+  color: #2a6ebb;              /* Azul suave */
+  margin-bottom: 20px;
+}
+
+.botones button {
+  background-color: #d9eaf7;   /* Azul pastel */
+  color: #333333;              /* Texto oscuro */
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.botones button:hover {
+  background-color: #bcd4e6;   /* Azul un poco más fuerte */
+}
+
+/* Caja de información */
+.info {
+ .descripcion {
+  background-color: #0b1a3a;   /* Azul oscuro */
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.descripcion h1 {
+  color: #00bfff;              /* Azul celeste brillante */
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.descripcion p {
+  color: #e0e0e0;              /* Texto blanco/gris claro */
+  font-size: 1.2em;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+}
+
+/* Botones inferiores */
+footer {
+  margin: 40px 0;
+}
+
+button.contacto {
+  background-color: #a3d2ca;   /* Verde pastel */
+  color: #333333;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button.solicitud {
+  background-color: transparent;
+  border: 2px solid #a3d2ca;
+  color: #333333;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+/* Barra de navegación */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a2e;   /* Azul oscuro elegante */
+  padding: 15px 30px;
+  color: #ffffff;
+  font-family: 'Segoe UI', sans-serif;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3); /* Sombra sutil */
+}
+
+.logo {
+  font-size: 1.4em;
+  font-weight: bold;
+  color: #00bfff;              /* Azul celeste corporativo */
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;                   /* Espacio amplio entre enlaces */
+  margin: 0;
+  padding: 0;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.menu li a:hover {
+  color: #00bfff;              /* Azul celeste al pasar el mouse */
+}
+
+.search input {
+  padding: 6px 12px;
+  border-radius: 20px;         /* Bordes redondeados */
+  border: 1px solid #ccc;
+  outline: none;
+}

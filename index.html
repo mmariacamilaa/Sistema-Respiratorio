@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SISTEMA RESPIRATORIO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <nav class="navbar">
+    <div class="logo">
+      <span></span> <span>BIENESTAR RESPIRATORIO</span>
+    </div>
+    <ul class="menu">
+      <li><a href="#">INICIO</a></li>
+      <li><a href="#">INFORMACION</a></li>
+      <li><a href="#">ENFERMEDADES</a></li>
+    </ul>
+    <div class="search">
+      <input type="text" placeholder="Buscar...">
+    </div>
+  </nav>
+  <header>
+    <h1>SISTEMA RESPIRATORIO</h1>
+    <p> El sistema respiratorio es el conjunto de órganos encargados de captar el oxígeno del aire y eliminar el dióxido de carbono producido por el cuerpo. Gracias a este proceso, las células obtienen el oxígeno necesario para producir energía y mantener el organismo en funcionamiento..Está compuesto por órganos como la nariz, faringe, laringe, tráquea, bronquios y pulmones.</p>
+  </header>
+
+  <section class="hero">
+    <img src="pulmones.webp" alt="Pulmones tecnológicos">
+  </section>
+
+  <section class="ENFERMEDADES">
+    <h2>ENFERMEDADES RESPIRATORIAS</h2>
+    <div class="botones">
+      <button onclick="mostrarInfo('Gripe')">GRIPE</button>
+      <button onclick="mostrarInfo('Sinusitis')">SINUSITIS</button>
+      <button onclick="mostrarInfo('Rinitis Alérgica')">RINITIS ALERGICA</button>
+      <button onclick="mostrarInfo('Covid-19')">COVID-19</button>
+      <button onclick="mostrarInfo('Asma')">ASMA</button>
+      <button onclick="mostrarInfo('Neumonia')">NEUMONIA</button>
+      <button onclick="mostrarInfo('Bronquitis')">BRONQUITIS</button>
+      <button onclick="mostrarInfo('Tuberculosis')">TUBERCULOSIS</button>
+    </div>
+    <div id="info" class="info"></div>
+  </section>
+
+  <footer>
+    <button class="contacto">Contactar</button>
+    <button class="solicitud">Enviar solicitud</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
