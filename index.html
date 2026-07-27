@@ -3,52 +3,194 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SISTEMA RESPIRATORIO</title>
+  <title>Sistema Respiratorio</title>
   <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
-     <nav class="navbar">
-    <div class="logo">
-      <span></span> <span>BIENESTAR RESPIRATORIO</span>
-    </div>
-    <ul class="menu">
-      <li><a href="#">INICIO</a></li>
-      <li><a href="#">INFORMACION</a></li>
-      <li><a href="#">ENFERMEDADES</a></li>
-    </ul>
-    <div class="search">
-      <input type="text" placeholder="Buscar...">
-    </div>
-  </nav>
   <header>
-    <h1>SISTEMA RESPIRATORIO</h1>
-    <p> El sistema respiratorio es el conjunto de órganos encargados de captar el oxígeno del aire y eliminar el dióxido de carbono producido por el cuerpo. Gracias a este proceso, las células obtienen el oxígeno necesario para producir energía y mantener el organismo en funcionamiento..Está compuesto por órganos como la nariz, faringe, laringe, tráquea, bronquios y pulmones.</p>
+    <h1>Sistema Respiratorio</h1>
+    <p>Aprende cómo funciona, sus principales enfermedades y cómo mantener tu salud.</p>
   </header>
 
-  <section class="hero">
-    <img src="pulmones.webp" alt="Pulmones tecnológicos">
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Anatomía</a>
+    <a href="#">Funciones</a>
+    <a href="#">Enfermedades</a>
+    <a href="#">Prevención</a>
+    <a href="#">Hábitos Saludables</a>
+    <a href="#">Contacto</a>
+  </nav>
+
+  <section>
+    <h2>ENFERMEDADES RESPIRATORIAS</h2>
+
+    <div class="card">
+      <h3>Rinitis Alérgica</h3>
+      <p>La rinitis alérgica es una inflamación de la mucosa nasal que se produce al inhalar sustancias alérgicas. Sus síntomas principales son estornudos frecuentes, congestión nasal y picazón. Los tratamientos comunes incluyen evitar los alérgenos, usar medicamentos y recibir inmunoterapia.</p>
+      <button>Ver más información</button>
+    </div>
+
+    <div class="card">
+      <h3>Covid-19</h3>
+      <p>El Covid-19 es una enfermedad causada por el virus SARS-CoV-2 . Se transmite a través de gotitas respiratorias. Los síntomas incluyen fiebre, tos, dificultad para respirar, secreción o congestión nasal, dolores corporales y otros</p>
+      <button>Ver más información</button>
+    </div>
   </section>
 
-  <section class="ENFERMEDADES">
-    <h2>ENFERMEDADES RESPIRATORIAS</h2>
-    <div class="botones">
-      <button onclick="mostrarInfo('Gripe')">GRIPE</button>
-      <button onclick="mostrarInfo('Sinusitis')">SINUSITIS</button>
-      <button onclick="mostrarInfo('Rinitis Alérgica')">RINITIS ALERGICA</button>
-      <button onclick="mostrarInfo('Covid-19')">COVID-19</button>
-      <button onclick="mostrarInfo('Asma')">ASMA</button>
-      <button onclick="mostrarInfo('Neumonia')">NEUMONIA</button>
-      <button onclick="mostrarInfo('Bronquitis')">BRONQUITIS</button>
-      <button onclick="mostrarInfo('Tuberculosis')">TUBERCULOSIS</button>
+  <section class="prevencion" id="prevencion">
+
+    <div class="prevencion-card">
+
+        <div class="prevencion-header">
+
+            <i class="fa-solid fa-shield-heart"></i>
+
+            <div>
+                <span>Recomendaciones médicas</span>
+                <h2>Cuida tu salud respiratoria</h2>
+            </div>
+
+        </div>
+
+        <p class="prevencion-texto">
+            Mantener una buena salud respiratoria ayuda a prevenir enfermedades,
+            mejorar la oxigenación del cuerpo y fortalecer el sistema inmunológico.
+        </p>
+
+        <div class="prevencion-grid">
+
+            <div class="item">
+
+                <div class="icono">
+                    <i class="fa-solid fa-ban-smoking"></i>
+                </div>
+
+                <div>
+                    <h3>Evita el tabaco</h3>
+                    <p>Reduce el riesgo de asma, bronquitis y enfermedades pulmonares crónicas.</p>
+                </div>
+
+            </div>
+
+            <div class="item">
+
+                <div class="icono">
+                    <i class="fa-solid fa-syringe"></i>
+                </div>
+
+                <div>
+                    <h3>Vacúnate</h3>
+                    <p>Las vacunas ayudan a prevenir infecciones respiratorias graves como la neumonía.</p>
+                </div>
+
+            </div>
+
+            <div class="item">
+
+                <div class="icono">
+                    <i class="fa-solid fa-person-running"></i>
+                </div>
+
+                <div>
+                    <h3>Realiza actividad física</h3>
+                    <p>El ejercicio fortalece los pulmones y mejora la capacidad respiratoria.</p>
+                </div>
+
+            </div>
+
+            <div class="item">
+
+                <div class="icono">
+                    <i class="fa-solid fa-droplet"></i>
+                </div>
+
+                <div>
+                    <h3>Mantente hidratado</h3>
+                    <p>Beber suficiente agua ayuda a mantener las vías respiratorias húmedas y saludables.</p>
+                </div>
+
+            </div>
+
+        </div>
+
     </div>
-    <div id="info" class="info"></div>
+
+</section>
+
+  <footer>
+    <p>© 2026 Sistema Respiratorio.</p>
+    <p>Información educativa</p>
+     <p>SERVICIO NACIONAL DE APRENDIZAJE</p>
+     <p>SENA</p>
+  </footer>
+</body>
+</html>
+
+<body>
+  <header>
+    <h1>Sistema Respiratorio</h1>
+    <p>Explora las secciones para aprender más.</p>
+  </header>
+
+  <nav>
+    <a onclick="mostrarSeccion('inicio')">Inicio</a>
+    <a onclick="mostrarSeccion('anatomia')">Anatomía</a>
+    <a onclick="mostrarSeccion('funciones')">Funciones</a>
+    <a onclick="mostrarSeccion('enfermedades')">Enfermedades</a>
+    <a onclick="mostrarSeccion('prevencion')">Prevención</a>
+    <a onclick="mostrarSeccion('habitos')">Hábitos Saludables</a>
+    <a onclick="mostrarSeccion('contacto')">Contacto</a>
+  </nav>
+
+  <!-- Secciones -->
+  <section id="inicio" class="active">
+    <h2>Bienvenido</h2>
+    <p>En esta página aprenderás sobre el sistema respiratorio y cómo cuidarlo.</p>
+  </section>
+
+  <section id="anatomia">
+    <h2>Anatomía</h2>
+    <p>El sistema respiratorio está compuesto por la nariz, faringe, laringe, tráquea, bronquios y pulmones.</p>
+  </section>
+
+  <section id="funciones">
+    <h2>Funciones</h2>
+    <p>Su función principal es el intercambio de oxígeno y dióxido de carbono entre el cuerpo y el ambiente.</p>
+  </section>
+
+  <section id="enfermedades">
+    <h2>Enfermedades</h2>
+    <p>Algunas enfermedades comunes son el asma, la neumonía y la bronquitis.</p>
+  </section>
+
+  <section id="prevencion">
+    <h2>Prevención</h2>
+    <p>Evita el tabaco, mantén una buena higiene y vacúnate para prevenir enfermedades respiratorias.</p>
+  </section>
+
+  <section id="habitos">
+    <h2>Hábitos Saludables</h2>
+    <p>Haz ejercicio regularmente, mantén una dieta equilibrada y respira aire limpio.</p>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Para más información, escribe a: salud@sistemarespiratorio.com</p>
   </section>
 
   <footer>
-    <button class="contacto">Contactar</button>
-    <button class="solicitud">Enviar solicitud</button>
+    <p>© 2024 Sistema Respiratorio. Todos los derechos reservados.</p>
   </footer>
 
-  <script src="script.js"></script>
-</body>
-</html>
+  <script>
+    function mostrarSeccion(id) {
+      // Ocultar todas las secciones
+      const secciones = document.querySelectorAll("section");
+      secciones.forEach(sec => sec.classList.remove("active"));
+
+      // Mostrar la sección seleccionada
+      document.getElementById(id).classList.add("active");
+    }
+  </script>
